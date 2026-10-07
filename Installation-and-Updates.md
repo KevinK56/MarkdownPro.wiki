@@ -12,7 +12,7 @@ Both packages are **self-contained** (`win-x64`) and include the .NET 8 and Wind
 
 1. Download the latest `MarkdownPro-Setup-v*.exe` from [**GitHub Releases**](https://github.com/KevinK56/MarkdownPro/releases/latest).
 2. Run the installer executable.
-3. **License & Terms of Use**: Review the MIT License & Terms of Use and select **I accept the agreement** to continue.
+3. **License & Terms of Use**: Review the GNU General Public License v3.0 (GPL-3.0) & Terms of Use and select **I accept the agreement** to continue.
 4. **Additional Tasks**:
    - **Create a desktop shortcut**: Places a *Markdown Pro* shortcut on your Desktop.
    - **Associate `.md`, `.markdown`, `.mdown`, and `.mkd` files**: Registers Markdown Pro in Windows Explorer so you can double-click or right-click → *Open with → Markdown Pro*.
@@ -41,7 +41,7 @@ If you prefer not to run an installer:
 ## 3. First-Run License Acceptance & Default App Prompt
 
 On your first launch of Markdown Pro:
-1. **License & Terms of Use**: If not yet accepted in your user profile, a dialog displays the MIT License and Offline Privacy Notice. Click **I Accept** to save your acceptance in `%LOCALAPPDATA%\MarkdownPro\session.json`.
+1. **License & Terms of Use**: If not yet accepted in your user profile, a dialog displays the GNU GPL v3.0 License and Offline Privacy Notice. Click **I Accept** to save your acceptance in `%LOCALAPPDATA%\MarkdownPro\session.json`.
 2. **Default `.md` Handler Prompt**: Markdown Pro checks if it is registered as your default handler for `.md` files. You can choose:
    - **Set as Default**: Registers the `.md`, `.markdown`, `.mdown`, and `.mkd` file associations under `HKEY_CURRENT_USER` and opens Windows *Default Apps* settings.
    - **Later**: Asks again next launch.
@@ -78,3 +78,4 @@ sequenceDiagram
   - **Download & Install**: Downloads the new installer with a live progress bar, saves your session, runs the silent upgrade, and restarts Markdown Pro.
   - **Release Notes**: Opens the GitHub Release changelog in your browser.
   - **Dismiss**: Hides the banner for the current session.
+

@@ -62,7 +62,7 @@ All file operations, authoring tools, snippets, and settings are organized in st
 - **Set as Default App for `.md` Files...**: Registers file associations and opens Windows *Default Apps* settings.
 - **Check for Updates on Startup**: Toggles automatic GitHub release checks on launch.
 - **Check for Updates...**: Manually checks GitHub Releases for a newer version.
-- **License & Terms of Use...**: Displays the MIT License and Privacy Notice.
+- **License & Terms of Use...**: Displays the GNU General Public License v3.0 (GPL-3.0) and Privacy Notice.
 - **About Markdown Pro**: Displays current version info and repository links.
 
 ---
@@ -102,3 +102,4 @@ The left sidebar is divided into two sections:
 - **Status Bar (`#007acc`)**: Displays:
   - Left: Full file path (or `Starter Workspace` / `Unsaved Document`).
   - Right: Live cursor position (`Ln X, Col Y`), word and character counts (`Words: X | Chars: Y`), and encoding (`UTF-8`).
+

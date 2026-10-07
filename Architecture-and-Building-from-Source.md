@@ -74,7 +74,7 @@ MarkdownPro/
 ├── build-portable.bat              # Builds self-contained app + Portable ZIP
 ├── generate-icon.ps1               # Generates Assets/app.ico
 ├── installer.iss                   # Inno Setup 6 script
-├── LICENSE                         # MIT License & Terms of Use
+├── LICENSE                         # GNU GPL v3.0 License & Terms of Use
 ├── nuget.config                    # NuGet package source configuration
 └── MarkdownPro.slnx                # Visual Studio Solution
 ```
@@ -118,3 +118,4 @@ Every push to `master` / `main` (excluding documentation-only commits) or manual
 2. **Build WinUI 3 App & Installer**: Generates `app.ico`, builds the self-contained `win-x64` WinUI 3 binary directory (including `.pri` and `.xbf` resources), packages the Portable `.zip`, and compiles `MarkdownPro-Setup-v*.exe` with Inno Setup 6.
 3. **Publish GitHub Release**: Generates changelog notes from Git history and publishes both the Setup `.exe` and Portable `.zip` to GitHub Releases.
 4. **Release Notification**: Optionally sends a release notification email if notification secrets are configured.
+

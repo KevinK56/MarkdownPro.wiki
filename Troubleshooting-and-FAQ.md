@@ -74,3 +74,4 @@ If you ever want to reset Markdown Pro back to its factory-default starter state
 If you encounter a bug or have a feature request:
 1. Check if `%LOCALAPPDATA%\MarkdownPro\crash.log` exists and copy any relevant stack trace entries.
 2. Open an issue on GitHub: [**https://github.com/KevinK56/MarkdownPro/issues**](https://github.com/KevinK56/MarkdownPro/issues).
+

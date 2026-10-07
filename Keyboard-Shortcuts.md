@@ -28,3 +28,4 @@ Markdown Pro supports standard Windows keyboard accelerators across the workspac
 | `Ctrl + Y` | Redo | Redoes the last undone edit. |
 | `Ctrl + A` | Select All | Selects all Markdown text in the active editor tab. |
 | `Ctrl + C` / `Ctrl + V` / `Ctrl + X` | Copy / Paste / Cut | Standard clipboard operations in the code editor. |
+

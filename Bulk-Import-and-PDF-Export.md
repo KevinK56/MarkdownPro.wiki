@@ -61,3 +61,4 @@ You can insert this in three ways:
 When generating a PDF or printing:
 - The preview background automatically normalizes to crisp white (`#ffffff`) with dark ink (`#000000`), even if you were authoring in **Dark Preview** mode.
 - `<pre>`, `<blockquote>`, `<table>`, and `.mermaid` diagram containers use `page-break-inside: avoid` so diagrams and code blocks are not sliced in half across page boundaries.
+

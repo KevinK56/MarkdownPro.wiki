@@ -35,3 +35,4 @@ flowchart LR
 - **Single-Instance Tab Forwarding**: Opening any `.md`, `.markdown`, `.mdown`, `.mkd`, or `.txt` file from Windows Explorer automatically opens a new tab inside your already-running Markdown Pro window.
 - **Persistent Workspace Session**: Remembers your open tabs, active document, open folder tree, sidebar visibility, and preview theme between launches.
 - **Built-in GitHub Auto-Updater**: Checks [GitHub Releases](https://github.com/KevinK56/MarkdownPro/releases) for newer versions and upgrades your installation in-place with one click.
+
